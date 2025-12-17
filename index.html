@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 18</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-link {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: none;
+      font-size: 1.3em;
+      display: inline-block;
+      margin-top: 5px;
+      color: #CD212A;
+      transition: transform 0.2s;
+    }
+    .audio-link:hover {
+        transform: scale(1.2);
+    }
+    .audio-link:focus {
+        outline: none;
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 18: Resolvendo a Vida 🇮🇹<br>(Risolvere la Vita Quotidiana)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao!</em> Bem-vindo(a) à aula 18. Hoje vamos enfrentar o mundo da burocracia e dos serviços do dia a dia, como ir aos Correios (<em>la Posta</em>) ou ao banco (<em>la banca</em>). Para dar e receber instruções, vamos aprender uma ferramenta gramatical essencial: o <strong>Imperativo Informal</strong>, usado para dar ordens ou conselhos a uma pessoa com quem temos intimidade (a forma "tu"). Além disso, vamos aprofundar e consolidar nosso conhecimento sobre as <strong>preposições articuladas</strong>, que são cruciais para indicar lugares específicos como "no banco" ou "do correio". Com esta aula, você se sentirá muito mais preparado para resolver as pequenas e grandes tarefas da vida cotidiana na Itália. <em>Siamo pronti ad affrontare la burocrazia?</em> (Estamos prontos para enfrentar a burocracia?)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Serviços Públicos</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>L'ufficio postale</strong> <button class="audio-link" onclick="playAudio('L\'ufficio postale')">🔊</button></td>
+    <td>A agência dos Correios<br><span class="ipa">/lufˈfi.tʃo poˈsta.le/</span><br><span class="pronuncia-guia">(Luf-FÍ-tcho pos-TÁ-le)</span></td>
+    <td><strong>Il conto corrente</strong> <button class="audio-link" onclick="playAudio('Il conto corrente')">🔊</button></td>
+    <td>A conta corrente<br><span class="ipa">/il ˈkon.to korˈrɛn.te/</span><br><span class="pronuncia-guia">(Il CÔN-to cor-RÊN-te)</span></td>
+  </tr>
+  <tr>
+    <td><strong>La banca</strong> <button class="audio-link" onclick="playAudio('La banca')">🔊</button></td>
+    <td>O banco<br><span class="ipa">/la ˈbaŋ.ka/</span><br><span class="pronuncia-guia">(La BÁN-ca)</span></td>
+    <td><strong>Il prelievo</strong> <button class="audio-link" onclick="playAudio('Il prelievo')">🔊</button></td>
+    <td>O saque<br><span class="ipa">/il preˈljɛ.vo/</span><br><span class="pronuncia-guia">(Il pre-LIÉ-vo)</span></td>
+  </tr>
+  <tr>
+    <td><strong>La lettera</strong> <button class="audio-link" onclick="playAudio('La lettera')">🔊</button></td>
+    <td>A carta<br><span class="ipa">/la ˈlɛt.te.ra/</span><br><span class="pronuncia-guia">(La LÉT-te-ra)</span></td>
+    <td><strong>Il versamento</strong> <button class="audio-link" onclick="playAudio('Il versamento')">🔊</button></td>
+    <td>O depósito<br><span class="ipa">/il ver.saˈmen.to/</span><br><span class="pronuncia-guia">(Il ver-sa-MÊN-to)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il pacco</strong> <button class="audio-link" onclick="playAudio('Il pacco')">🔊</button></td>
+    <td>O pacote, a encomenda<br><span class="ipa">/il ˈpak.ko/</span><br><span class="pronuncia-guia">(Il PÁK-ko)</span></td>
+    <td><strong>Il bancomat</strong> <button class="audio-link" onclick="playAudio('Il bancomat')">🔊</button></td>
+    <td>O caixa eletrônico<br><span class="ipa">/il ˈbaŋ.ko.mat/</span><br><span class="pronuncia-guia">(Il BÁN-co-mat)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il francobollo</strong> <button class="audio-link" onclick="playAudio('Il francobollo')">🔊</button></td>
+    <td>O selo<br><span class="ipa">/il fran.koˈbol.lo/</span><br><span class="pronuncia-guia">(Il fran-co-BÓL-lo)</span></td>
+    <td><strong>I contanti</strong> <button class="audio-link" onclick="playAudio('I contanti')">🔊</button></td>
+    <td>O dinheiro em espécie<br><span class="ipa">/i konˈtan.ti/</span><br><span class="pronuncia-guia">(I con-TÁN-ti)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Spedire</strong> <button class="audio-link" onclick="playAudio('Spedire')">🔊</button></td>
+    <td>Enviar, Despachar<br><span class="ipa">/speˈdi.re/</span><br><span class="pronuncia-guia">(Spe-DÍ-re)</span></td>
+    <td><strong>La carta di credito</strong> <button class="audio-link" onclick="playAudio('La carta di credito')">🔊</button></td>
+    <td>O cartão de crédito<br><span class="ipa">/la ˈkar.ta di ˈkrɛ.di.to/</span><br><span class="pronuncia-guia">(La CÁR-ta di CRÉ-di-to)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Ritirare</strong> <button class="audio-link" onclick="playAudio('Ritirare')">🔊</button></td>
+    <td>Retirar<br><span class="ipa">/ri.tiˈra.re/</span><br><span class="pronuncia-guia">(Ri-ti-RÁ-re)</span></td>
+    <td><strong>La bolletta</strong> <button class="audio-link" onclick="playAudio('La bolletta')">🔊</button></td>
+    <td>A conta (de luz, gás...)<br><span class="ipa">/la bolˈlet.ta/</span><br><span class="pronuncia-guia">(La bol-LÉT-ta)</span></td>
+  </tr>
+   <tr>
+    <td><strong>La fila / La coda</strong> <button class="audio-link" onclick="playAudio('La fila. La coda')">🔊</button></td>
+    <td>A fila<br><span class="ipa">/la ˈfi.la/, /la ˈko.da/</span><br><span class="pronuncia-guia">(La FÍ-la / La CÔ-da)</span></td>
+    <td><strong>Pagare</strong> <button class="audio-link" onclick="playAudio('Pagare')">🔊</button></td>
+    <td>Pagar<br><span class="ipa">/paˈɡa.re/</span><br><span class="pronuncia-guia">(Pa-GÁ-re)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Lo sportello</strong> <button class="audio-link" onclick="playAudio('Lo sportello')">🔊</button></td>
+    <td>O guichê, o caixa<br><span class="ipa">/lo sporˈtɛl.lo/</span><br><span class="pronuncia-guia">(Lo spor-TÉL-lo)</span></td>
+    <td><strong>Il modulo</strong> <button class="audio-link" onclick="playAudio('Il modulo')">🔊</button></td>
+    <td>O formulário<br><span class="ipa">/il ˈmɔ.du.lo/</span><br><span class="pronuncia-guia">(Il MÓ-du-lo)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Firmare</strong> <button class="audio-link" onclick="playAudio('Firmare')">🔊</button></td>
+    <td>Assinar<br><span class="ipa">/firˈma.re/</span><br><span class="pronuncia-guia">(Fir-MÁ-re)</span></td>
+    <td><strong>Il documento</strong> <button class="audio-link" onclick="playAudio('Il documento')">🔊</button></td>
+    <td>O documento<br><span class="ipa">/il do.kuˈmen.to/</span><br><span class="pronuncia-guia">(Il do-cu-MÊN-to)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 L'Imperativo Informale (tu)</h4>
+  <p>O imperativo é o modo verbal que usamos para dar ordens, conselhos, instruções ou fazer um convite. A forma informal é usada com pessoas que tratamos por "tu" (amigos, família, etc.).</p>
+  
+  <h4>Formação do Imperativo Afirmativo (tu)</h4>
+  <p>A regra é um pouco peculiar, mas fácil de memorizar:</p>
+   <table>
+    <tr><th>Terminação</th><th>Regra de Formação</th><th>Infinitivo</th><th>Imperativo (tu)</th></tr>
+    <tr><td>Verbos em <strong>-ARE</strong></td><td>Use a 3ª pessoa do singular (lui/lei) do Presente Indicativo.</td><td>parl<strong>are</strong> (falar)</td><td>Parl<strong>a</strong>! <button class="audio-link" onclick="playAudio('Parla!')">🔊</button></td></tr>
+    <tr><td>Verbos em <strong>-ERE</strong></td><td>Use a 2ª pessoa do singular (tu) do Presente Indicativo.</td><td>legg<strong>ere</strong> (ler)</td><td>Legg<strong>i</strong>! <button class="audio-link" onclick="playAudio('Leggi!')">🔊</button></td></tr>
+    <tr><td>Verbos em <strong>-IRE</strong></td><td>Use a 2ª pessoa do singular (tu) do Presente Indicativo.</td><td>apr<strong>ire</strong> (abrir)</td><td>Apr<strong>i</strong>! <button class="audio-link" onclick="playAudio('Apri!')">🔊</button></td></tr>
+  </table>
+
+   <h4>Formação do Imperativo Negativo (tu)</h4>
+   <p>A forma negativa é ainda mais simples e é a mesma para todas as conjugações: <strong>NON + Infinitivo do verbo</strong>.</p>
+   <ul>
+       <li><strong>Non parlare</strong> così forte! <button class="audio-link" onclick="playAudio('Non parlare così forte!')">🔊</button> (Não fale tão alto!)</li>
+       <li><strong>Non leggere</strong> la mia posta! <button class="audio-link" onclick="playAudio('Non leggere la mia posta!')">🔊</button> (Não leia minha correspondência!)</li>
+       <li><strong>Non aprire</strong> quella porta! <button class="audio-link" onclick="playAudio('Non aprire quella porta!')">🔊</button> (Não abra aquela porta!)</li>
+   </ul>
+</div>
+
+<div class="nota-gramatical">
+    <h4>💡 Preposizioni Articolate (Revisão e Uso Prático)</h4>
+    <p>Como vimos, as preposições articuladas são a fusão de uma preposição simples (<strong>a, di, da, in, su</strong>) com um artigo definido. Elas são essenciais para falar de lugares específicos.</p>
+    <table>
+        <tr><th>Preposição + Artigo</th><th>il</th><th>lo</th><th>l'</th><th>la</th><th>i</th><th>gli</th><th>le</th></tr>
+        <tr><td><strong>a</strong> (a, para)</td><td><strong>al</strong></td><td><strong>allo</strong></td><td><strong>all'</strong></td><td><strong>alla</strong></td><td><strong>ai</strong></td><td><strong>agli</strong></td><td><strong>alle</strong></td></tr>
+        <tr><td><strong>di</strong> (de)</td><td><strong>del</strong></td><td><strong>dello</strong></td><td><strong>dell'</strong></td><td><strong>della</strong></td><td><strong>dei</strong></td><td><strong>degli</strong></td><td><strong>delle</strong></td></tr>
+        <tr><td><strong>da</strong> (de, desde, no)</td><td><strong>dal</strong></td><td><strong>dallo</strong></td><td><strong>dall'</strong></td><td><strong>dalla</strong></td><td><strong>dai</strong></td><td><strong>dagli</strong></td><td><strong>dalle</strong></td></tr>
+        <tr><td><strong>in</strong> (em)</td><td><strong>nel</strong></td><td><strong>nello</strong></td><td><strong>nell'</strong></td><td><strong>nella</strong></td><td><strong>nei</strong></td><td><strong>negli</strong></td><td><strong>nelle</strong></td></tr>
+        <tr><td><strong>su</strong> (sobre)</td><td><strong>sul</strong></td><td><strong>sullo</strong></td><td><strong>sull'</strong></td><td><strong>sulla</strong></td><td><strong>sui</strong></td><td><strong>sugli</strong></td><td><strong>sulle</strong></td></tr>
+    </table>
+    
+    <h4>Exemplos no Contexto dos Serviços</h4>
+    <ul>
+        <li>Vado <strong>alla</strong> posta. (<em>a + la</em> posta) <button class="audio-link" onclick="playAudio('Vado alla posta.')">🔊</button></li>
+        <li>Prendi il numero <strong>allo</strong> sportello. (<em>a + lo</em> sportello) <button class="audio-link" onclick="playAudio('Prendi il numero allo sportello.')">🔊</button></li>
+        <li>Ho preso i soldi <strong>dal</strong> bancomat. (<em>da + il</em> bancomat) <button class="audio-link" onclick="playAudio('Ho preso i soldi dal bancomat.')">🔊</button></li>
+        <li>Metti la firma <strong>sul</strong> modulo. (<em>su + il</em> modulo) <button class="audio-link" onclick="playAudio('Metti la firma sul modulo.')">🔊</button></li>
+    </ul>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Devo andare in posta per spedire un pacco. <button class="audio-link" onclick="playAudio('Devo andare in posta per spedire un pacco.')">🔊</button></td><td><span class="ipa">/ˈde.vo anˈda.re in ˈpɔ.sta per speˈdi.re um ˈpak.ko/</span><br><span class="pronuncia-guia">(DÊ-vo an-DÁ-re in PÓS-ta per spe-DÍ-re um PÁK-ko)</span></td><td>Tenho que ir aos Correios para enviar um pacote.</td></tr>
+    <tr><td>2. Per favore, va' tu per me. Io non ho tempo. <button class="audio-link" onclick="playAudio('Per favore, va\' tu per me. Io non ho tempo.')">🔊</button></td><td><span class="ipa">/per faˈvo.re va tu per me ˈi.o non ɔ ˈtɛm.po/</span><br><span class="pronuncia-guia">(Per fa-VÔ-re, vá tu per mé. Í-o non ó TÊM-po)</span></td><td>Por favor, vá você por mim. Eu não tenho tempo.</td></tr>
+    <tr><td>3. Prendi il numero e aspetta il tuo turno. <button class="audio-link" onclick="playAudio('Prendi il numero e aspetta il tuo turno.')">🔊</button></td><td><span class="ipa">/ˈprɛn.di il ˈnu.me.ro e aˈspɛt.ta il ˈtu.o ˈtur.no/</span><br><span class="pronuncia-guia">(PRÊN-di il NÚ-me-ro e as-PÉT-ta il TÚ-o TÚR-no)</span></td><td>Pegue a senha e espere sua vez.</td></tr>
+    <tr><td>4. Non fare la fila sbagliata! <button class="audio-link" onclick="playAudio('Non fare la fila sbagliata!')">🔊</button></td><td><span class="ipa">/non ˈfa.re la ˈfi.la zbaʎˈʎa.ta/</span><br><span class="pronuncia-guia">(Non FÁ-re la FÍ-la zba-LHIÁ-ta!)</span></td><td>Não pegue a fila errada!</td></tr>
+    <tr><td>5. Scusi, devo spedire questa lettera all'estero. <button class="audio-link" onclick="playAudio('Scusi, devo spedire questa lettera all\'estero.')">🔊</button></td><td><span class="ipa">/ˈsku.zi ˈde.vo speˈdi.re ˈkwe.sta ˈlɛt.te.ra alˈlɛ.ste.ro/</span><br><span class="pronuncia-guia">(SCÚ-zi, DÊ-vo spe-DÍ-re QUÊS-ta LÉT-te-ra al-LÉS-te-ro)</span></td><td>Com licença, tenho que enviar esta carta para o exterior.</td></tr>
+    <tr><td>6. Compra dei francobolli per queste cartoline. <button class="audio-link" onclick="playAudio('Compra dei francobolli per queste cartoline.')">🔊</button></td><td><span class="ipa">/ˈkom.pra dei fran.koˈbol.li per ˈkwe.ste kar.toˈli.ne/</span><br><span class="pronuncia-guia">(CÔM-pra déi fran-co-BÓL-li per QUÊS-te car-to-LÍ-ne)</span></td><td>Compre selos para estes cartões postais.</td></tr>
+    <tr><td>7. C'è da pagare una bolletta. <button class="audio-link" onclick="playAudio('C\'è da pagare una bolletta.')">🔊</button></td><td><span class="ipa">/tʃɛ da paˈɡa.re ˈu.na bolˈlet.ta/</span><br><span class="pronuncia-guia">(Tché da pa-GÁ-re Ú-na bol-LÉT-ta)</span></td><td>Tem que pagar uma conta.</td></tr>
+    <tr><td>8. Apri la busta e controlla i documenti. <button class="audio-link" onclick="playAudio('Apri la busta e controlla i documenti.')">🔊</button></td><td><span class="ipa">/ˈa.pri la ˈbu.sta e konˈtrɔl.la i do.kuˈmen.ti/</span><br><span class="pronuncia-guia">(Á-pri la BÚS-ta e con-TRÓL-la i do-cu-MÊN-ti)</span></td><td>Abra o envelope e verifique os documentos.</td></tr>
+    <tr><td>9. Non dimenticare di mettere la firma sul modulo. <button class="audio-link" onclick="playAudio('Non dimenticare di mettere la firma sul modulo.')">🔊</button></td><td><span class="ipa">/non di.men.tiˈka.re di ˈmet.te.re la ˈfir.ma sul ˈmɔ.du.lo/</span><br><span class="pronuncia-guia">(Non di-men-ti-CÁ-re di MÉT-te-re la FÍR-ma sul MÓ-du-lo)</span></td><td>Não se esqueça de colocar a assinatura no formulário.</td></tr>
+    <tr><td>10. Devo andare in banca per fare un versamento. <button class="audio-link" onclick="playAudio('Devo andare in banca per fare un versamento.')">🔊</button></td><td><span class="ipa">/ˈde.vo anˈda.re in ˈbaŋ.ka per ˈfa.re un ver.saˈmen.to/</span><br><span class="pronuncia-guia">(DÊ-vo an-DÁ-re in BÁN-ca per FÁ-re un ver-sa-MÊN-to)</span></td><td>Tenho que ir ao banco para fazer um depósito.</td></tr>
+    <tr><td>11. Voglio fare un prelievo dal mio conto. <button class="audio-link" onclick="playAudio('Voglio fare un prelievo dal mio conto.')">🔊</button></td><td><span class="ipa">/ˈvɔʎ.ʎo ˈfa.re um preˈljɛ.vo dal ˈmi.o ˈkon.to/</span><br><span class="pronuncia-guia">(VÓ-lho FÁ-re um pre-LIÉ-vo dal MÍ-o CÔN-to)</span></td><td>Quero fazer um saque da minha conta.</td></tr>
+    <tr><td>12. Preleva duecento euro dal bancomat. <button class="audio-link" onclick="playAudio('Preleva duecento euro dal bancomat.')">🔊</button></td><td><span class="ipa">/preˈlɛ.va dweˈtʃɛn.to ˈɛu.ro dal ˈbaŋ.ko.mat/</span><br><span class="pronuncia-guia">(Pre-LÉ-va due-TCHÊN-to ÉU-ro dal BÁN-co-mat)</span></td><td>Saque duzentos euros do caixa eletrônico.</td></tr>
+    <tr><td>13. Scrivi il tuo nome e cognome qui. <button class="audio-link" onclick="playAudio('Scrivi il tuo nome e cognome qui.')">🔊</button></td><td><span class="ipa">/ˈskri.vi il ˈtu.o ˈno.me e koɲˈɲo.me kwi/</span><br><span class="pronuncia-guia">(SCRÍ-vi il TÚ-o NÔ-me e co-NHÔ-me cuí)</span></td><td>Escreva seu nome e sobrenome aqui.</td></tr>
+    <tr><td>14. Parla con l'impiegato allo sportello. <button class="audio-link" onclick="playAudio('Parla con l\'impiegato allo sportello.')">🔊</button></td><td><span class="ipa">/ˈpar.la kon lim.pjeˈɡa.to ˈal.lo sporˈtɛl.lo/</span><br><span class="pronuncia-guia">(PÁR-la con lim-pie-GÁ-to ÁL-lo spor-TÉL-lo)</span></td><td>Fale com o funcionário no guichê.</td></tr>
+    <tr><td>15. Non perdere il tuo documento! <button class="audio-link" onclick="playAudio('Non perdere il tuo documento!')">🔊</button></td><td><span class="ipa">/non ˈpɛr.de.re il ˈtu.o do.kuˈmen.to/</span><br><span class="pronuncia-guia">(Non PÉR-de-re il TÚ-o do-cu-MÊN-to!)</span></td><td>Não perca o seu documento!</td></tr>
+    <tr><td>16. Vai prima in banca e poi alla posta. <button class="audio-link" onclick="playAudio('Vai prima in banca e poi alla posta.')">🔊</button></td><td><span class="ipa">/ˈvai ˈpri.ma in ˈbaŋ.ka e ˈpɔi ˈal.la ˈpɔ.sta/</span><br><span class="pronuncia-guia">(Vái PRÍ-ma in BÁN-ca e pói ÁL-la PÓS-ta)</span></td><td>Vá primeiro ao banco e depois aos Correios.</td></tr>
+    <tr><td>17. Ricorda di portare il passaporto. <button class="audio-link" onclick="playAudio('Ricorda di portare il passaporto.')">🔊</button></td><td><span class="ipa">/riˈkɔr.da di porˈta.re il pas.saˈpɔr.to/</span><br><span class="pronuncia-guia">(Ri-CÓR-da di por-TÁ-re il pas-sa-PÓR-to)</span></td><td>Lembre-se de levar o passaporte.</td></tr>
+    <tr><td>18. Non prendere troppi contanti. <button class="audio-link" onclick="playAudio('Non prendere troppi contanti.')">🔊</button></td><td><span class="ipa">/non ˈprɛn.de.re ˈtrɔp.pi konˈtan.ti/</span><br><span class="pronuncia-guia">(Non PRÊN-de-re TRÓP-pi con-TÁN-ti)</span></td><td>Não pegue dinheiro demais.</td></tr>
+    <tr><td>19. Paga con la carta di credito, è più sicuro. <button class="audio-link" onclick="playAudio('Paga con la carta di credito, è più sicuro.')">🔊</button></td><td><span class="ipa">/ˈpa.ɡa kon la ˈkar.ta di ˈkrɛ.di.to ɛ ˈpju siˈku.ro/</span><br><span class="pronuncia-guia">(PÁ-ga con la CÁR-ta di CRÉ-di-to, é piú si-CÚ-ro)</span></td><td>Pague com o cartão de crédito, é mais seguro.</td></tr>
+    <tr><td>20. Chiedi all'impiegato se ha bisogno di altro. <button class="audio-link" onclick="playAudio('Chiedi all\'impiegato se ha bisogno di altro.')">🔊</button></td><td><span class="ipa">/ˈkjɛ.di al.lim.pjeˈɡa.to se a biˈzoɲ.ɲo di ˈal.tro/</span><br><span class="pronuncia-guia">(QUIÉ-di al-lim-pie-GÁ-to se á bi-ZÔ-nho di ÁL-tro)</span></td><td>Pergunte ao funcionário se ele precisa de algo mais.</td></tr>
+    <tr><td>21. Non aspettare fino all'ultimo giorno. <button class="audio-link" onclick="playAudio('Non aspettare fino all\'ultimo giorno.')">🔊</button></td><td><span class="ipa">/non a.spetˈta.re ˈfi.no alˈlul.ti.mo ˈdʒor.no/</span><br><span class="pronuncia-guia">(Non as-pet-TÁ-re FÍ-no al-LÚL-ti-mo DJÓR-no)</span></td><td>Não espere até o último dia.</td></tr>
+    <tr><td>22. Fa' una fotocopia del tuo documento. <button class="audio-link" onclick="playAudio('Fa\' una fotocopia del tuo documento.')">🔊</button></td><td><span class="ipa">/fa ˈu.na fo.toˈkɔ.pja del ˈtu.o do.kuˈmen.to/</span><br><span class="pronuncia-guia">(Fá Ú-na fo-to-CÓ-pia del TÚ-o do-cu-MÊN-to)</span></td><td>Faça uma fotocópia do seu documento.</td></tr>
+    <tr><td>23. Metti tutto in una cartella. <button class="audio-link" onclick="playAudio('Metti tutto in una cartella.')">🔊</button></td><td><span class="ipa">/ˈmet.ti ˈtut.to in ˈu.na karˈtɛl.la/</span><br><span class="pronuncia-guia">(MÉT-ti TÚT-to in Ú-na car-TÉL-la)</span></td><td>Coloque tudo em uma pasta.</td></tr>
+    <tr><td>24. Scrivi una mail al direttore della banca. <button class="audio-link" onclick="playAudio('Scrivi una mail al direttore della banca.')">🔊</button></td><td><span class="ipa">/ˈskri.vi ˈu.na mɛil al di.retˈto.re ˈdel.la ˈbaŋ.ka/</span><br><span class="pronuncia-guia">(SCRÍ-vi Ú-na mêil al di-ret-TÔ-re DÉL-la BÁN-ca)</span></td><td>Escreva um e-mail para o gerente do banco.</td></tr>
+    <tr><td>25. Non usare il telefono mentre sei in fila. <button class="audio-link" onclick="playAudio('Non usare il telefono mentre sei in fila.')">🔊</button></td><td><span class="ipa">/non uˈza.re il teˈlɛ.fo.no ˈmen.tre ˈsɛi in ˈfi.la/</span><br><span class="pronuncia-guia">(Non u-ZÁ-re il te-LÉ-fo-no MÊN-tre séi in FÍ-la)</span></td><td>Não use o telefone enquanto estiver na fila.</td></tr>
+    <tr><td>26. Dammi il tuo indirizzo per la spedizione. <button class="audio-link" onclick="playAudio('Dammi il tuo indirizzo per la spedizione.')">🔊</button></td><td><span class="ipa">/ˈdam.mi il ˈtu.o in.diˈrit.tso per la spe.ditˈtsjo.ne/</span><br><span class="pronuncia-guia">(DÁM-mi il TÚ-o in-di-RÍT-tso per la spe-di-TSIÔ-ne)</span></td><td>Dê-me o seu endereço para o envio.</td></tr>
+    <tr><td>27. Dimmi se hai bisogno di aiuto. <button class="audio-link" onclick="playAudio('Dimmi se hai bisogno di aiuto.')">🔊</button></td><td><span class="ipa">/ˈdim.mi se ˈai biˈzoɲ.ɲo di aˈju.to/</span><br><span class="pronuncia-guia">(DÍM-mi se ái bi-ZÔ-nho di a-IÚ-to)</span></td><td>Diga-me se você precisa de ajuda.</td></tr>
+    <tr><td>28. Stai attento quando attraversi la strada. <button class="audio-link" onclick="playAudio('Stai attento quando attraversi la strada.')">🔊</button></td><td><span class="ipa">/stai atˈtɛn.to ˈkwan.do at.traˈvɛr.si la ˈstra.da/</span><br><span class="pronuncia-guia">(Stái at-TÊN-to QUÁN-do at-tra-VÉR-si la STRÁ-da)</span></td><td>Preste atenção (esteja atento) quando atravessar a rua.</td></tr>
+    <tr><td>29. Ho bisogno di spedire questo pacco urgente. <button class="audio-link" onclick="playAudio('Ho bisogno di spedire questo pacco urgente.')">🔊</button></td><td><span class="ipa">/ɔ biˈzoɲ.ɲo di speˈdi.re ˈkwe.sto ˈpak.ko urˈdʒɛn.te/</span><br><span class="pronuncia-guia">(Ó bi-ZÔ-nho di spe-DÍ-re QUÊS-to PÁK-ko ur-DJÊN-te)</span></td><td>Preciso enviar este pacote urgente.</td></tr>
+    <tr><td>30. Allora vai allo sportello delle raccomandate. <button class="audio-link" onclick="playAudio('Allora vai allo sportello delle raccomandate.')">🔊</button></td><td><span class="ipa">/alˈlo.ra ˈvai ˈal.lo sporˈtɛl.lo ˈdel.le rak.ko.manˈda.te/</span><br><span class="pronuncia-guia">(Al-LÔ-ra vái ÁL-lo spor-TÉL-lo DÉL-le rak-ko-man-DÁ-te)</span></td><td>Então vá ao guichê de cartas registradas.</td></tr>
+    <tr><td>31. Non arrabbiarti, c'è sempre molta fila qui. <button class="audio-link" onclick="playAudio('Non arrabbiarti, c\'è sempre molta fila qui.')">🔊</button></td><td><span class="ipa">/non ar.rabˈbjar.ti tʃɛ ˈsɛm.pre ˈmol.ta ˈfi.la kwi/</span><br><span class="pronuncia-guia">(Non ar-rab-BIÁR-ti, tché SÊM-pre MÓL-ta FÍ-la cuí)</span></td><td>Não se zangue, há sempre muita fila aqui.</td></tr>
+    <tr><td>32. Sii paziente, per favore. <button class="audio-link" onclick="playAudio('Sii paziente, per favore.')">🔊</button></td><td><span class="ipa">/ˈsi.i patˈtsjɛn.te per faˈvo.re/</span><br><span class="pronuncia-guia">(SÍ-i pa-TSIÊN-te, per fa-VÔ-re)</span></td><td>Seja paciente, por favor.</td></tr>
+    <tr><td>33. Abbi un po' di fiducia. <button class="audio-link" onclick="playAudio('Abbi un po\' di fiducia.')">🔊</button></td><td><span class="ipa">/ˈab.bi um pɔ di fiˈdu.tʃa/</span><br><span class="pronuncia-guia">(ÁB-bi um pó di fi-DÚ-tcha)</span></td><td>Tenha um pouco de confiança.</td></tr>
+    <tr><td>34. Voglio aprire un conto in banca. <button class="audio-link" onclick="playAudio('Voglio aprire un conto in banca.')">🔊</button></td><td><span class="ipa">/ˈvɔʎ.ʎo aˈpri.re un ˈkon.to in ˈbaŋ.ka/</span><br><span class="pronuncia-guia">(VÓ-lho a-PRÍ-re un CÔN-to in BÁN-ca)</span></td><td>Quero abrir uma conta no banco.</td></tr>
+    <tr><td>35. Bene, compila questo modulo. <button class="audio-link" onclick="playAudio('Bene, compila questo modulo.')">🔊</button></td><td><span class="ipa">/ˈbɛ.ne ˈkom.pi.la ˈkwe.sto ˈmɔ.du.lo/</span><br><span class="pronuncia-guia">(BÉ-ne, CÔM-pi-la QUÊS-to MÓ-du-lo)</span></td><td>Bem, preencha este formulário.</td></tr>
+    <tr><td>36. Non scrivere fuori dalle righe. <button class="audio-link" onclick="playAudio('Non scrivere fuori dalle righe.')">🔊</button></td><td><span class="ipa">/non ˈskri.ve.re ˈfwɔ.ri ˈdal.le ˈri.ɡe/</span><br><span class="pronuncia-guia">(Non SCRÍ-ve-re FUÓ-ri DÁL-le RÍ-gue)</span></td><td>Não escreva fora das linhas.</td></tr>
+    <tr><td>37. Mi serve una marca da bollo. <button class="audio-link" onclick="playAudio('Mi serve una marca da bollo.')">🔊</button></td><td><span class="ipa">/mi ˈsɛr.ve ˈu.na ˈmar.ka da ˈbol.lo/</span><br><span class="pronuncia-guia">(Mi SÉR-ve Ú-na MÁR-ca da BÓL-lo)</span></td><td>Preciso de um selo fiscal.</td></tr>
+    <tr><td>38. La puoi comprare dal tabaccaio. <button class="audio-link" onclick="playAudio('La puoi comprare dal tabaccaio.')">🔊</button></td><td><span class="ipa">/la ˈpwɔi komˈpra.re dal ta.bakˈka.jo/</span><br><span class="pronuncia-guia">(La puói com-PRÁ-re dal ta-bak-KÁ-io)</span></td><td>Você pode comprá-lo na tabacaria.</td></tr>
+    <tr><td>39. Non chiudere la busta prima di farla controllare. <button class="audio-link" onclick="playAudio('Non chiudere la busta prima di farla controllare.')">🔊</button></td><td><span class="ipa">/non ˈkju.de.re la ˈbu.sta ˈpri.ma di ˈfar.la kon.trolˈla.re/</span><br><span class="pronuncia-guia">(Non QUIÚ-de-re la BÚS-ta PRÍ-ma di FÁR-la con-trol-LÁ-re)</span></td><td>Não feche o envelope antes de mostrá-lo para verificação.</td></tr>
+    <tr><td>40. Fa' attenzione, questo pacco è fragile. <button class="audio-link" onclick="playAudio('Fa\' attenzione, questo pacco è fragile.')">🔊</button></td><td><span class="ipa">/fa at.tenˈtsjo.ne ˈkwe.sto ˈpak.ko ɛ ˈfra.dʒi.le/</span><br><span class="pronuncia-guia">(Fá at-ten-TSIÔ-ne, QUÊS-to PÁK-ko é FRÁ-dji-le)</span></td><td>Tenha cuidado, este pacote é frágil.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: L'Ufficio Postale Italiano</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Andare all'ufficio postale in Italia può essere un'esperienza culturale interessante. Prima di tutto, dimentica l'idea di una fila ordinata. Appena entri, la prima cosa da fare è cercare una macchinetta e prendere il "numerino", un biglietto con un numero. Poi, devi guardare il tabellone luminoso e aspettare il tuo turno. A volte l'attesa può essere molto lunga. L'ufficio postale italiano non serve solo per spedire lettere e pacchi. È un centro di servizi multifunzionale. Qui puoi pagare quasi tutte le bollette (luce, gas, telefono), ricaricare il cellulare, e gestire un conto corrente chiamato "BancoPosta". Per questo motivo, c'è sempre molta gente. Quando finalmente arriva il tuo turno, vai allo sportello indicato. Spiega cosa devi fare e l'impiegato ti darà le istruzioni. Ricorda: sii paziente e porta sempre con te un documento d'identità.
+</p>
+<p><strong>Pergunta:</strong> Qual é o primeiro passo a ser feito ao entrar em um correio italiano?</p>
+<ol type="A">
+  <li>Andare direttamente allo sportello e chiedere informazioni.</li>
+  <li>Entrare in una fila e aspettare pazientemente.</li>
+  <li>Cercare una macchinetta e prendere un biglietto con un numero.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Transforme em um comando informal (tu): "Tu parli piano." -> _________ piano!</li>
+    <li>Escolha a preposição articulada correta: "Vado (alla/nella) posta."</li>
+    <li>Transforme em um comando informal negativo: "Tu apri la finestra." -> _________ la finestra!</li>
+    <li>Complete com a preposição articulada: "Ho un appuntamento _________ medico (da + il)."</li>
+    <li>Traduza para o italiano: "Não leia minhas mensagens!"</li>
+    <li>Complete com a forma irregular do imperativo: "(Tu, andare) _________ a casa!"</li>
+    <li>Escolha a preposição articulada correta: "Metti la firma (sul/nel) contratto."</li>
+    <li>Traduza para o italiano: "Seja bom!" (usar `essere`)</li>
+    <li>Complete com a preposição articulada: "Prendo un caffè _________ bar (al/dal)."</li>
+    <li>Transforme em um comando informal negativo: "Tu hai paura." -> _________ paura!</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: As Vogais Finais</h4>
+  <p>Uma característica marcante do italiano é que todas as vogais no final das palavras são pronunciadas de forma clara e distinta. Em português, tendemos a "comer" ou reduzir as vogais finais (ex: "genti" vira "gentch"). Em italiano, isso não acontece.</p>
+  <p>Pratique pronunciar a vogal final de forma completa e aberta. Isso fará uma enorme diferença na clareza da sua fala.</p>
+  <ul>
+    <li><strong>Cas<u>a</u></strong> (pronuncie o "a" final, não "casuh")</li>
+    <li><strong>Grand<u>e</u></strong> (pronuncie o "e" final, não "grandj")</li>
+    <li><strong>Amic<u>i</u></strong> (pronuncie o "i" final, não "amitch")</li>
+    <li><strong>Libr<u>o</u></strong> (pronuncie o "o" final, não "libru")</li>
+  </ul>
+   <p>Ouvir e imitar falantes nativos é a melhor maneira de treinar o seu ouvido e a sua boca para esta pronúncia correta.</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Il Tabaccaio: Muito Mais que Cigarros</h4>
+  <p>Na Itália, a "tabaccheria" (ou "tabacchi") é uma instituição. Reconhecível pela grande letra "T" em sua fachada, este lugar vende muito mais do que apenas cigarros. É um centro de serviços essencial para o dia a dia. No "tabaccaio", você pode comprar selos (<em>francobolli</em>), selos fiscais (<em>marca da bollo</em>), passagens de ônibus e metrô (<em>biglietti</em>), recarregar o celular e até pagar algumas contas (<em>bollette</em>). Para muitas tarefas pequenas, ir ao tabaccaio é muito mais rápido e conveniente do que ir aos correios. Saber o que você pode resolver ali economiza muito tempo e te faz sentir como um verdadeiro local.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>O <strong>imperativo informal (tu)</strong> é usado para dar ordens e conselhos a amigos e familiares.</li>
+  <li><strong>Afirmativo:</strong> `parla`, `prendi`, `apri`. <strong>Negativo:</strong> `non parlare`, `non prendere`, `non aprire`.</li>
+  <li>As <strong>preposições articuladas</strong> (<em>al, sullo, dalla, negli...</em>) são cruciais para indicar lugares específicos e são formadas pela fusão de uma preposição simples com um artigo.</li>
+  <li>Você aprendeu o vocabulário para se virar em serviços públicos como os <strong>Correios</strong> e o <strong>banco</strong>.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Dê 4 instruções curtas para um amigo que precisa ir ao banco para sacar dinheiro. Use o imperativo informal e pelo menos duas preposições articuladas. Exemplo: <em>"Prima di tutto, prendi la tua carta. Poi, vai al bancomat..."</em>. <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>C</strong> (Cercare una macchinetta e prendere un biglietto con un numero.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>Parla</li>
+    <li>alla</li>
+    <li>Non aprire</li>
+    <li>dal medico</li>
+    <li>Non leggere i miei messaggi!</li>
+    <li>Va' / Vai</li>
+    <li>sul</li>
+    <li>Sii buono!</li>
+    <li>al</li>
+    <li>Non avere</li>
+  </ol>
+</div>
+
+<script>
+    function playAudio(text) {
+        if ('speechSynthesis' in window) {
+            // Cancelar qualquer áudio que esteja tocando
+            window.speechSynthesis.cancel();
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT'; // Define o idioma para Italiano
+            utterance.rate = 0.9; // Velocidade um pouco mais lenta para melhor compreensão
+            
+            window.speechSynthesis.speak(utterance);
+        } else {
+            alert("Desculpe, seu navegador não suporta a funcionalidade de áudio nativa.");
+        }
+    }
+</script>
+
+</body>
+</html>
